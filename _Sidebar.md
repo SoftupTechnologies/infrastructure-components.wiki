@@ -1,5 +1,5 @@
 # Setup
 
-[Aws cli setup](aws-cli-setup)
+[Aws cli setup](Aws-cli-setup)
 
-[Aws cdk installation](aws-cli-installation)
+[Aws cdk installation](Aws-cli-installation)
