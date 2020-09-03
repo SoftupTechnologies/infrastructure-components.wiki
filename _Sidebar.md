@@ -1,6 +1,6 @@
 # Setup
 
-[Overview](Setup-overview.md)
+[Overview](Setup-overview)
 
 [Aws cli setup](Aws-cli-setup)
 
