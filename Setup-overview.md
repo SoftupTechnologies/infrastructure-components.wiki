@@ -1,0 +1,1 @@
+Setup section will include the environment preparation that we need to work with this boilerplate. Things like **aws cli**, and **aws cdk** which is a development kit that we will use to generate our resources and logic between infrastructure components. The output from **aws cdk** is a cloudformation template that is deployed to aws.
